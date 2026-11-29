@@ -4,3 +4,5 @@ Write a function Linear_Regression() to create a linear regression model using S
 Write a function evaluation_metrics_for_regression(y_true, y_pred) to compute common evaluation metrics for regression tasks using Scikit-learn
 ### 2. Ridge Regression
 Write a function ridge_regression(random_state) that creates and returns a Ridge Regression model using Scikit-learn
+### 3. Lasso Regression
+Write a function lasso_regression(random_state) that creates and returns a Lasso Regression model using Scikit-learn
