@@ -6,3 +6,5 @@ Write a function evaluation_metrics_for_regression(y_true, y_pred) to compute co
 Write a function ridge_regression(random_state) that creates and returns a Ridge Regression model using Scikit-learn
 ### 3. Lasso Regression
 Write a function lasso_regression(random_state) that creates and returns a Lasso Regression model using Scikit-learn
+### 4. SHAP: In-Depth Model Explainability and Feature Insights
+Write a function get_shap_explainer_and_values(model, X_train, X_test) that helps generate model explanations using the SHAP library
