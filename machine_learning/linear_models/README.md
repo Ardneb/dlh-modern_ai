@@ -10,3 +10,5 @@ Write a function lasso_regression(random_state) that creates and returns a Lasso
 Write a function get_shap_explainer_and_values(model, X_train, X_test) that helps generate model explanations using the SHAP library
 ### 5. Build a Logistic Classifier
 Write a function Logistic_Regression_Model(random_state) to create a logistic regression model using Scikit-learn, which performs binary classification by fitting a logistic function
+### 6. Build SVM Classifier with Different Kernels
+Write a function get_SVM_model(name, random_state) to create a Support Vector Machine (SVM) classifier using Scikit-learn with the specified kernel
