@@ -83,6 +83,9 @@ def prepare_split(voc, split):
 
     samples = ROOT / f"{split}_samples.txt"
 
+    if not samples.exists():
+        samples = voc / "ImageSets" / "Main" / f"{split}.txt"
+
     for sample in samples.read_text().splitlines():
         if not sample.strip():
             continue
