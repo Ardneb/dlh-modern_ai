@@ -7,11 +7,11 @@ classification using the Sequential class
 from tensorflow import keras
 
 
-def build_model(input_dim, neurons_h):
+def build_model(input_dim, neuros_h):
     """Builds a shallow neural network model with a single hidden layer"""
     model = keras.Sequential
     model.add(keras.layers.Dense(
-        neurons_h,
+        neuros_h,
         activation="sigmoid",
         input_dim=input_dim
     ))
