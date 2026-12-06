@@ -1,0 +1,2 @@
+### 0. Build Model using Sequential
+Write a function build_model(input_dim, neuros_h) to create a shallow neural network with a single hidden layer to perform multi-class classification using the Sequential class
