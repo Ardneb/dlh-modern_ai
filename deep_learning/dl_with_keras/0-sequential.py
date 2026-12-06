@@ -9,7 +9,7 @@ from tensorflow import keras
 
 def build_model(input_dim, neuros_h):
     """Builds a shallow neural network model with a single hidden layer"""
-    model = keras.Sequential
+    model = keras.Sequential()
     model.add(keras.layers.Dense(
         neuros_h,
         activation="sigmoid",
