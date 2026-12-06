@@ -1,0 +1,7 @@
+
+.venv/
+.venv_backup/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+deep_learning/cv_apps/datasets/
