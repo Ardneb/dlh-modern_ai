@@ -5,4 +5,6 @@ import tensorflow as tf
 
 def predict(model, X, verbose=0):
     """Makes predictions on a given dataset using a trained Keras model"""
-    return model.predict(X, verbose=verbose)
+    probabilities = model.predict(X, verbose=verbose)
+    predictions = probabilities.argmax(axis=1).tolist()
+    return predictions
