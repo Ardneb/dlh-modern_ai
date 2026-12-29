@@ -10,3 +10,5 @@ Write a function train_model(model, X, Y, epochs, verbose=1) that trains a Keras
 Write a function evaluate_model(model, X, Y, verbose=0) to assess a trained Keras model's performance on a given data
 ### 5. Save and Load Model
 Write two functions, save_model(model, filepath) and load_model(filepath), to save and reload a Keras model, including its architecture, weights, and optimizer state
+### 6. Save and Load Model Weights
+Write two functions, save_model_weights(model, filepath) and load_model_weights(model, filepath), to save and reload only the weights of a trained Keras model
