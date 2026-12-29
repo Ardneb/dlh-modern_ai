@@ -6,3 +6,5 @@ Write a function build_model(input_dim, neurons_h) to create a shallow neural ne
 Write a function compile_model(model, learning_rate=0.01) to configure the keras model for training having
 ### 3. Train Model
 Write a function train_model(model, X, Y, epochs, verbose=1) that trains a Keras model
+### 4. Evaluate Model
+Write a function evaluate_model(model, X, Y, verbose=0) to assess a trained Keras model's performance on a given data
