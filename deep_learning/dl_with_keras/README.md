@@ -4,3 +4,5 @@ Write a function build_model(input_dim, neuros_h) to create a shallow neural net
 Write a function build_model(input_dim, neurons_h) to create a shallow neural network with a single hidden layer to perform multi-class classification, without using the Sequential class
 ### 2. Compile Model
 Write a function compile_model(model, learning_rate=0.01) to configure the keras model for training having
+### 3. Train Model
+Write a function train_model(model, X, Y, epochs, verbose=1) that trains a Keras model
