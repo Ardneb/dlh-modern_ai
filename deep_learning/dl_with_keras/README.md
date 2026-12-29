@@ -8,3 +8,5 @@ Write a function compile_model(model, learning_rate=0.01) to configure the keras
 Write a function train_model(model, X, Y, epochs, verbose=1) that trains a Keras model
 ### 4. Evaluate Model
 Write a function evaluate_model(model, X, Y, verbose=0) to assess a trained Keras model's performance on a given data
+### 5. Save and Load Model
+Write two functions, save_model(model, filepath) and load_model(filepath), to save and reload a Keras model, including its architecture, weights, and optimizer state
