@@ -23,7 +23,7 @@ def train_with_gradient_descent_variant(
         bs = len(x_train)
     elif variant == 'stochastic':
         bs = 1  # Single sample per update
-    elif variant == 'mini-batch':
+    elif variant == 'mini_batch':
         bs = batch_size
 
     return optimizer, bs
