@@ -3,7 +3,7 @@
 Function returns a configured gradient descent optimizer and
 the appropriate batch size based on the selected gradient descent variant
 """
-import tensorflow as keras
+from tensorflow import keras
 
 
 def train_with_gradient_descent_variant(
