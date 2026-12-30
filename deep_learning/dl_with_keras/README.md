@@ -16,3 +16,5 @@ Write two functions, save_model_weights(model, filepath) and load_model_weights(
 Write a function predict(model, X, verbose=0) to make predictions on a given dataset using a trained Keras model
 ### 8. Build a Deep Neural Network
 Write a function build_deep_model(input_dim, hidden_layers) to create a deep neural network to perform multi-class classification
+### 9. Getting started with TensorBoard
+Write a function log_to_tensorboard(log_dir, model, X, Y, epochs, verbose=1) to log a Keras model’s training metrics to TensorBoard
