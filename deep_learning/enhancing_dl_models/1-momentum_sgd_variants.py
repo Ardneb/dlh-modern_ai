@@ -19,4 +19,5 @@ def get_optimizer_SGD(name, lr, momentum=0.0, nesterov=False):
         return keras.optimizers.SGD(
             learning_rate=lr,
             momentum=momentum,
-            nesterov=nesterov)
+            nesterov=True
+            )
