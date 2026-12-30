@@ -13,11 +13,11 @@ def get_optimizer_SGD(name, lr, momentum=0.0, nesterov=False):
     """
     if name == 'SGD':
         return keras.optimizers.SGD(learning_rate=lr)
-    elif name == 'SGD+momentum':
+    elif name == 'SGD+Momentum':
         return keras.optimizers.SGD(learning_rate=lr, momentum=momentum)
     elif name == 'SGD+Momentum+Nesterov':
         return keras.optimizers.SGD(
             learning_rate=lr,
             momentum=momentum,
-            nesterov=True
+            nesterov=nesterov
             )
